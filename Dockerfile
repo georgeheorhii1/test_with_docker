@@ -30,4 +30,4 @@ WORKDIR /app
 COPY . /app
 
 # Run the test script
-CMD ["python", "test_youtube.py"]
+CMD ["pytest", "-q"]
